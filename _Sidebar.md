@@ -1,2 +1,2 @@
-* [Home](/)
-* [Stripe](stripe)
+* [Home](./)
+* [Stripe](./stripe)
