@@ -1,6 +1,6 @@
 * [Home](./)
 * Usage
-** [Usage - Card](./Usage-card)
-** [Usage - Direct Debit](./Usage---Direct-Debit)
+  * [Card](./Usage-card)
+  * [Direct Debit](./Usage---Direct-Debit)
 * Payment Extensions
-** [Stripe](./stripe)
+  * [Stripe](./stripe)
