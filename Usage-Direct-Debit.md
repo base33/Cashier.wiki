@@ -1,4 +1,4 @@
-Process exactly the same as per [Usage - Card](./usage - card)
+Process exactly the same as per [Usage - Card](./usage---card)
 For Direct Debits, the code and process is exactly the same, except you create the ```PaymentIntentRequest``` like this:
 ```csharp
 var paymentIntentCreated = Cashier.CreateNewPaymentIntent(PaymentIntentRequest.CreateDirectDebit(
